@@ -5577,6 +5577,13 @@
                 "26.3-66.1.10",
                 "26.3-66.1.11"
             ]
+        },
+        "26.4": {
+            "latest": "26.4-67.0.0",
+            "recommended": null,
+            "versions": [
+                "26.4-67.0.0"
+            ]
         }
     },
     "versions": {
@@ -207454,6 +207461,52 @@
             "mcversion": "26.3",
             "recommended": false,
             "version": "66.1.9"
+        },
+        "26.4-67.0.0": {
+            "branch": null,
+            "build": 0,
+            "files": {
+                "changelog": {
+                    "classifier": "changelog",
+                    "extension": "txt",
+                    "hash": "31f0cae73010a2313e67cd24797cbb43"
+                },
+                "installer": {
+                    "classifier": "installer",
+                    "extension": "jar",
+                    "hash": "ffca44f86aba480f1ef17e08c22d7f0f"
+                },
+                "mdk": {
+                    "classifier": "mdk",
+                    "extension": "zip",
+                    "hash": "a21c537d3d0356299eaf35432098db38"
+                },
+                "shim": {
+                    "classifier": "shim",
+                    "extension": "jar",
+                    "hash": "3b4d363a126532e2cba32aee24d88e9b"
+                },
+                "sources": {
+                    "classifier": "sources",
+                    "extension": "jar",
+                    "hash": "ac1740898bcd436c7e8989ff047579ad"
+                },
+                "universal": {
+                    "classifier": "universal",
+                    "extension": "jar",
+                    "hash": "e21eeb7a262f0423fd036e104c85b387"
+                },
+                "userdev": {
+                    "classifier": "userdev",
+                    "extension": "jar",
+                    "hash": "297a0f2aa3e3615b79a003d94cf51fcf"
+                }
+            },
+            "latest": true,
+            "longversion": "26.4-67.0.0",
+            "mcversion": "26.4",
+            "recommended": false,
+            "version": "67.0.0"
         }
     }
 }
