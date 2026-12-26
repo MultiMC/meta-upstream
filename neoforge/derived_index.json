@@ -2105,7 +2105,7 @@
             ]
         },
         "26.4.1": {
-            "latest": "26.4.1.5-beta",
+            "latest": "26.4.1.7-beta",
             "recommended": null,
             "versions": [
                 "26.4.1.0-beta",
@@ -2113,7 +2113,9 @@
                 "26.4.1.2-beta",
                 "26.4.1.3-beta",
                 "26.4.1.4-beta",
-                "26.4.1.5-beta"
+                "26.4.1.5-beta",
+                "26.4.1.6-beta",
+                "26.4.1.7-beta"
             ]
         }
     },
@@ -82138,12 +82140,96 @@
                     "legacy": false
                 }
             },
-            "latest": true,
+            "latest": false,
             "longversion": "26.4.1.5-beta",
             "mcversion": "26.4.1",
             "package": "neoforge",
             "recommended": false,
             "version": "5"
+        },
+        "26.4.1.6-beta": {
+            "branch": "beta",
+            "build": 6,
+            "files": {
+                "changelog": {
+                    "classifier": "changelog",
+                    "extension": "txt",
+                    "legacy": false
+                },
+                "installer": {
+                    "classifier": "installer",
+                    "extension": "jar",
+                    "legacy": false
+                },
+                "moddev-config": {
+                    "classifier": "moddev-config",
+                    "extension": "json",
+                    "legacy": false
+                },
+                "sources": {
+                    "classifier": "sources",
+                    "extension": "jar",
+                    "legacy": false
+                },
+                "universal": {
+                    "classifier": "universal",
+                    "extension": "jar",
+                    "legacy": false
+                },
+                "userdev": {
+                    "classifier": "userdev",
+                    "extension": "jar",
+                    "legacy": false
+                }
+            },
+            "latest": false,
+            "longversion": "26.4.1.6-beta",
+            "mcversion": "26.4.1",
+            "package": "neoforge",
+            "recommended": false,
+            "version": "6"
+        },
+        "26.4.1.7-beta": {
+            "branch": "beta",
+            "build": 7,
+            "files": {
+                "changelog": {
+                    "classifier": "changelog",
+                    "extension": "txt",
+                    "legacy": false
+                },
+                "installer": {
+                    "classifier": "installer",
+                    "extension": "jar",
+                    "legacy": false
+                },
+                "moddev-config": {
+                    "classifier": "moddev-config",
+                    "extension": "json",
+                    "legacy": false
+                },
+                "sources": {
+                    "classifier": "sources",
+                    "extension": "jar",
+                    "legacy": false
+                },
+                "universal": {
+                    "classifier": "universal",
+                    "extension": "jar",
+                    "legacy": false
+                },
+                "userdev": {
+                    "classifier": "userdev",
+                    "extension": "jar",
+                    "legacy": false
+                }
+            },
+            "latest": true,
+            "longversion": "26.4.1.7-beta",
+            "mcversion": "26.4.1",
+            "package": "neoforge",
+            "recommended": false,
+            "version": "7"
         }
     }
 }
