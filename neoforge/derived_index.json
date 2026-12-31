@@ -2106,7 +2106,7 @@
             ]
         },
         "26.4.1": {
-            "latest": "26.4.1.8-beta",
+            "latest": "26.4.1.9-beta",
             "recommended": null,
             "versions": [
                 "26.4.1.0-beta",
@@ -2117,7 +2117,8 @@
                 "26.4.1.5-beta",
                 "26.4.1.6-beta",
                 "26.4.1.7-beta",
-                "26.4.1.8-beta"
+                "26.4.1.8-beta",
+                "26.4.1.9-beta"
             ]
         }
     },
@@ -82310,12 +82311,54 @@
                     "legacy": false
                 }
             },
-            "latest": true,
+            "latest": false,
             "longversion": "26.4.1.8-beta",
             "mcversion": "26.4.1",
             "package": "neoforge",
             "recommended": false,
             "version": "8"
+        },
+        "26.4.1.9-beta": {
+            "branch": "beta",
+            "build": 9,
+            "files": {
+                "changelog": {
+                    "classifier": "changelog",
+                    "extension": "txt",
+                    "legacy": false
+                },
+                "installer": {
+                    "classifier": "installer",
+                    "extension": "jar",
+                    "legacy": false
+                },
+                "moddev-config": {
+                    "classifier": "moddev-config",
+                    "extension": "json",
+                    "legacy": false
+                },
+                "sources": {
+                    "classifier": "sources",
+                    "extension": "jar",
+                    "legacy": false
+                },
+                "universal": {
+                    "classifier": "universal",
+                    "extension": "jar",
+                    "legacy": false
+                },
+                "userdev": {
+                    "classifier": "userdev",
+                    "extension": "jar",
+                    "legacy": false
+                }
+            },
+            "latest": true,
+            "longversion": "26.4.1.9-beta",
+            "mcversion": "26.4.1",
+            "package": "neoforge",
+            "recommended": false,
+            "version": "9"
         }
     }
 }
