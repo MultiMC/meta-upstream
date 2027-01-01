@@ -1711,7 +1711,7 @@
             ]
         },
         "26.1.2": {
-            "latest": "26.1.2.131",
+            "latest": "26.1.2.132",
             "recommended": null,
             "versions": [
                 "26.1.2.0-beta",
@@ -1842,7 +1842,8 @@
                 "26.1.2.128",
                 "26.1.2.129",
                 "26.1.2.130",
-                "26.1.2.131"
+                "26.1.2.131",
+                "26.1.2.132"
             ]
         },
         "26.2": {
@@ -67867,12 +67868,54 @@
                     "legacy": false
                 }
             },
-            "latest": true,
+            "latest": false,
             "longversion": "26.1.2.131",
             "mcversion": "26.1.2",
             "package": "neoforge",
             "recommended": false,
             "version": "131"
+        },
+        "26.1.2.132": {
+            "branch": null,
+            "build": 132,
+            "files": {
+                "changelog": {
+                    "classifier": "changelog",
+                    "extension": "txt",
+                    "legacy": false
+                },
+                "installer": {
+                    "classifier": "installer",
+                    "extension": "jar",
+                    "legacy": false
+                },
+                "moddev-config": {
+                    "classifier": "moddev-config",
+                    "extension": "json",
+                    "legacy": false
+                },
+                "sources": {
+                    "classifier": "sources",
+                    "extension": "jar",
+                    "legacy": false
+                },
+                "universal": {
+                    "classifier": "universal",
+                    "extension": "jar",
+                    "legacy": false
+                },
+                "userdev": {
+                    "classifier": "userdev",
+                    "extension": "jar",
+                    "legacy": false
+                }
+            },
+            "latest": true,
+            "longversion": "26.1.2.132",
+            "mcversion": "26.1.2",
+            "package": "neoforge",
+            "recommended": false,
+            "version": "132"
         },
         "26.1.2.14-beta": {
             "branch": "beta",
